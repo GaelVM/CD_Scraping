@@ -1,6 +1,192 @@
 [
   {
     "metadata": {
+      "url": "https://pokemongo.com/news/communitydayclassic-treecko-jan-2027",
+      "relative_url": "/es/news/communitydayclassic-treecko-jan-2027",
+      "fecha_publicacion": "2026-12-14T18:00:12.780Z",
+      "fecha_modificacion": "2026-12-04T20:56:52.425Z",
+      "imagen": "https://lh3.googleusercontent.com/F-Hiip-9hJUCLFpVKgsSWv39mb-eTsm_Yuv-uM0RcCcu9csgMndSCzZN6-pGAgsS8Rapd-6h4YQHtQ6LE2PIQ92jnRW304rHCUe5EMqOD5U",
+      "tipo": "clasico"
+    },
+    "datos": {
+      "titulo": "Día de la Comunidad clásico de enero 2027: Treecko",
+      "tipo": "clasico",
+      "pokemon": "Treecko",
+      "fecha_evento": "2027-01-02",
+      "hora_inicio": "14:00",
+      "hora_fin": "17:00",
+      "movimiento_exclusivo": "",
+      "movimiento_dano": {
+        "Combates de Entrenador": 100,
+        "Gimnasios e incursiones": 100
+      },
+      "intro": [
+        {
+          "titulo": "Día de la Comunidad clásico de enero 2027: Treecko",
+          "contenido": [
+            {
+              "type": "paragraph",
+              "text": "Sábado 2 de enero de 2027 de 14:00 a 17:00 en la hora local"
+            },
+            {
+              "type": "paragraph",
+              "text": "¡Treecko, el Pokémon Geco Bosque, será el destacado durante el Día de la Comunidad clásico de enero!"
+            }
+          ]
+        },
+        {
+          "titulo": "Pokémon destacado",
+          "contenido": [
+            {
+              "type": "paragraph",
+              "text": "Treecko aparecerá salvaje con más frecuencia.*"
+            }
+          ]
+        },
+        {
+          "titulo": "Ataque destacado",
+          "contenido": [
+            {
+              "type": "paragraph",
+              "text": "Evolucionad a Grovyle (la evolución de Treecko) desde el inicio del evento hasta el 2 de enero de 2027 a las 21:00 en la hora local para conseguir un Sceptile que conoce el ataque cargado Planta Feroz."
+            }
+          ]
+        }
+      ],
+      "secciones": [
+        {
+          "titulo": "Ataque destacado",
+          "contenido": [
+            {
+              "type": "paragraph",
+              "text": "Planta Feroz"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Combates de Entrenador : 100 de daño",
+                "Gimnasios e incursiones : 100 de daño"
+              ]
+            }
+          ]
+        },
+        {
+          "titulo": "Investigación especial del Día de la Comunidad",
+          "contenido": [
+            {
+              "type": "paragraph",
+              "text": "Por 1,99 USD (o el precio equivalente en vuestra moneda local), podréis acceder a la investigación especial del Día de la Comunidad clásico de Treecko. Completad esta investigación para conseguir aún más recompensas las siguientes:"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Tres encuentros con Treecko con un fondo especial",
+                "Más encuentros con Treecko",
+                "1 pase de combate prémium",
+                "1 Caramelo Raro ++"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "¡Y muchas más sorpresas!"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Prestad atención para saber cuándo se pondrán a la venta las entradas de la investigación especial.",
+                "No olvidéis que ahora podéis comprar y regalar entradas a cualquiera de vuestras amistades con las que hayáis logrado el nivel de Gran Amistad o más.",
+                "Para regalar una entrada, tocad en la entrada de la investigación especial en la tienda del juego y, a continuación, en el botón Regalar en lugar de Comprar.**"
+              ]
+            }
+          ]
+        },
+        {
+          "titulo": "Bonus del evento",
+          "contenido": [
+            {
+              "type": "list",
+              "items": [
+                "Triple de PX por capturar Pokémon.",
+                "El Incienso (excepto el Incienso de aventura diaria) activado durante el evento durará tres horas.",
+                "¡Sacad algunas instantáneas durante el Día de la Comunidad clásico para disfrutar de una sorpresa!",
+                "Los Módulos Cebo durarán una hora y podrían atraer al Pokémon destacado.*"
+              ]
+            }
+          ]
+        },
+        {
+          "titulo": "Bonus de Módulo Cebo",
+          "contenido": [
+            {
+              "type": "paragraph",
+              "text": "El 2 de enero de 2027 de 14:00 a 21:00 en la hora local, será muy probable que Treecko aparezca en las Poképaradas con Módulos Cebo normales. Los Treecko atraídos por los Módulos Cebo normales seguirán teniendo muchas probabilidades de ser variocolor y tener un fondo especial. ¡Eso significa que tendréis muchas probabilidades de encontraros al Pokémon destacado incluso una vez terminado el evento!"
+            }
+          ]
+        },
+        {
+          "titulo": "Investigación de campo",
+          "contenido": [
+            {
+              "type": "paragraph",
+              "text": "¡Habrá una investigación de campo con la temática del Día de la Comunidad clásico de enero! ¡Capturad a Treecko para conseguir premios como Polvos Estelares, Super Balls, encuentros adicionales con Treecko y más sorpresas! Incluso os podríais encontrar una investigación de campo que culmina con encuentros con Treecko con fondo especial… Eso sí, ¡con un poco de suerte!"
+            }
+          ]
+        },
+        {
+          "titulo": "Tienda en línea de Pokémon GO – Ultrapack de entradas del Día de la Comunidad clásico de Treecko",
+          "contenido": [
+            {
+              "type": "paragraph",
+              "text": "¡El Ultrapack de entradas del Día de la Comunidad clásico de Treecko se pondrá a la venta por 1,99 USD (o el precio equivalente en vuestra moneda local) e incluye una entrada para el evento y cinco Ultra Balls!"
+            },
+            {
+              "type": "paragraph",
+              "text": "¡ Pronto podréis verlo en la Tienda en línea de Pokémon GO! !"
+            }
+          ]
+        },
+        {
+          "titulo": "¿Buscáis Entrenadores con los que jugar?",
+          "contenido": [
+            {
+              "type": "paragraph",
+              "text": "Si buscáis otros Entrenadores de vuestra zona con los que intercambiar, combatir o participar en incursiones el Día de la Comunidad, visitad el mapa o consultad eventos cercanos y encontraréis quedadas de la comunidad cercanas con días de antelación, para que podáis planificaros mejor. Estas quedadas de la comunidad las organizan los embajadores de la comunidad, que reciben apoyo oficial para celebrar eventos de Pokémon GO en sus comunidades. Si no hay embajadores de la comunidad cerca, podéis buscar quedadas cerca de donde os encontréis."
+            },
+            {
+              "type": "paragraph",
+              "text": "Obtened más información y encontrad vuestra comunidad"
+            },
+            {
+              "type": "paragraph",
+              "text": "¡Esperamos que estos recursos ayuden a los Entrenadores a ponerse en contacto entre ellos!"
+            },
+            {
+              "type": "paragraph",
+              "text": "Registraos en una quedada de embajador de la comunidad para conseguir una Investigación temporal que culmina en más encuentros con Treecko con un fondo especial, ¡así como otros objetos prémium como recompensa!"
+            },
+            {
+              "type": "paragraph",
+              "text": "¡Consultad el calendario de eventos para conocer los próximos eventos y quedadas de la comunidad en Pokémon GO y haced planes!"
+            },
+            {
+              "type": "paragraph",
+              "text": "Más información al respecto aquí."
+            },
+            {
+              "type": "paragraph",
+              "text": "Prestad siempre atención a vuestro entorno al jugar a Pokémon GO. Los próximos eventos estarán sujetos a cambios. No os olvidéis de seguirnos en las redes sociales, activar la recepción de notificaciones push y suscribiros a nuestros correos electrónicos para estar al día."
+            },
+            {
+              "type": "paragraph",
+              "text": "—El equipo de Pokémon GO"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "metadata": {
       "url": "https://pokemongo.com/news/communityday-november-2026-pawniard",
       "relative_url": "/es/news/communityday-november-2026-pawniard",
       "fecha_publicacion": "2026-10-21T17:00:00.000Z",
