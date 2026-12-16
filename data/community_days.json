@@ -1,6 +1,208 @@
 [
   {
     "metadata": {
+      "url": "https://pokemongo.com/news/communityday-january-2027-charcadet",
+      "relative_url": "/es/news/communityday-january-2027-charcadet",
+      "fecha_publicacion": "2026-12-15T18:00:37.627Z",
+      "fecha_modificacion": "2026-12-04T20:53:40.915Z",
+      "imagen": "https://lh3.googleusercontent.com/t9DqxYgJ-rsBUB9SJUj0J-pqPSRw9jX5cgSrKgthMoUWJdX0PqgIPmr7GnQkc0N9uCpimVoEpoJsLKkLILCk-HIvkOQ_n8tN2VEXQmTkFw",
+      "tipo": "normal"
+    },
+    "datos": {
+      "titulo": "Día de la Comunidad de enero de 2027: Charcadet",
+      "tipo": "normal",
+      "pokemon": "Charcadet",
+      "fecha_evento": "2027-01-16",
+      "hora_inicio": "14:00",
+      "hora_fin": "17:00",
+      "movimiento_exclusivo": "Espada Lamento",
+      "movimiento_dano": {
+        "Combates de Entrenador": 60,
+        "Gimnasios e incursiones": 75
+      },
+      "intro": [
+        {
+          "titulo": "Día de la Comunidad de enero de 2027: Charcadet",
+          "contenido": [
+            {
+              "type": "paragraph",
+              "text": "Sábado 16 de enero de 2027 de 14:00 a 17:00 en la hora local"
+            },
+            {
+              "type": "paragraph",
+              "text": "¡Charcadet, el Pokémon Piroescudero, será el destacado durante el Día de la Comunidad de enero!"
+            }
+          ]
+        },
+        {
+          "titulo": "Pokémon destacados",
+          "contenido": [
+            {
+              "type": "paragraph",
+              "text": "Charcadet aparecerá con más frecuencia de forma salvaje.*"
+            }
+          ]
+        },
+        {
+          "titulo": "Ataque destacado",
+          "contenido": [
+            {
+              "type": "paragraph",
+              "text": "Evolucionad a Charcadet durante el evento o hasta cuatro horas después de que termine para conseguir un Armarouge que conoce el ataque cargado Cañón Armadura o un Ceruledge que conoce el ataque cargado Espada Lamento."
+            }
+          ]
+        }
+      ],
+      "secciones": [
+        {
+          "titulo": "Ataque destacado",
+          "contenido": [
+            {
+              "type": "paragraph",
+              "text": "Cañón Armadura"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Combates de Entrenador: 90 de daño y reduce la defensa del usuario en dos tramos",
+                "Gimnasios e incursiones: 160 de daño"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Espada Lamento"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Combates de Entrenador: 60 de daño y aumenta la defensa del usuario en un tramo",
+                "Gimnasios e incursiones: 75 de daño"
+              ]
+            }
+          ]
+        },
+        {
+          "titulo": "Investigación especial del Día de la Comunidad",
+          "contenido": [
+            {
+              "type": "paragraph",
+              "text": "Por 1,99 USD (o el precio equivalente en vuestra moneda local), podréis acceder a la investigación especial del Día de la Comunidad de Charcadet. Completad esta investigación para conseguir aún más recompensas, incluidas las siguientes:"
+            },
+            {
+              "type": "list",
+              "items": [
+                "3 encuentros con Charcadet con fondos especiales",
+                "Más encuentros con Charcadet",
+                "1 pase de combate prémium",
+                "1 Caramelo Raro ++"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "¡Y muchas cosas más!"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Prestad atención para saber cuándo se pondrán a la venta las entradas de la investigación especial.",
+                "No olvidéis que ahora podéis comprar y regalar entradas a cualquiera de vuestras amistades con las que hayáis logrado el nivel de Gran Amistad o más.*",
+                "Para regalar una entrada, tocad en la entrada de la investigación especial en la tienda del juego y, a continuación, en el botón Regalar en lugar de Comprar.*"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Las entradas no son reembolsables (condición sujeta a la normativa vigente y las excepciones indicadas en las Condiciones de servicio). Tened en cuenta que esta investigación especial no incluye una insignia en el juego y ni una historia."
+            }
+          ]
+        },
+        {
+          "titulo": "Bonus del evento",
+          "contenido": [
+            {
+              "type": "list",
+              "items": [
+                "Requisito de evolución temporal: evolucionad a Charcadet en Armarouge después de derrotar a tres Pokémon de tipo Psíquico con Charcadet como compañero o evolucionad a Charcadet en Ceruledge después de derrotar a tres Pokémon de tipo Fantasma con Charcadet como compañero.*",
+                "El triple de Polvos Estelares por capturar Pokémon.",
+                "El doble de Caramelos por capturar Pokémon.",
+                "El doble de probabilidades de recibir Caramelos ++ por capturar Pokémon para Entrenadores de nivel 31 en adelante.",
+                "El Incienso (excepto el Incienso de aventura diaria) activado durante el evento durará tres horas.",
+                "¡Sacad instantáneas durante el Día de la Comunidad y puede que os llevéis una sorpresa!",
+                "Los Módulos Cebo durarán una hora y podría atraer al Pokémon destacado.**",
+                "Se puede realizar un intercambio especial hasta un máximo de dos al día.**",
+                "Los intercambios requerirán un 50 % menos de Polvos Estelares.**"
+              ]
+            }
+          ]
+        },
+        {
+          "titulo": "Bonus de Módulo Cebo",
+          "contenido": [
+            {
+              "type": "paragraph",
+              "text": "De 14:00 a 21:00 (hora local), será muy probable que Charcadet aparezca en las Poképaradas con Módulos Cebo normales. Los Charcadet atraídos por los Módulos Cebo normales seguirásn teniendo muchas probabilidades de ser variocolor y tener un fondo especial. ¡Y tendréis muchas probabilidades de encontraros al Pokémon destacado incluso una vez terminado el evento!"
+            }
+          ]
+        },
+        {
+          "titulo": "Investigación de campo",
+          "contenido": [
+            {
+              "type": "paragraph",
+              "text": "¡Habrá una investigación de campo con la temática del Día de la Comunidad de enero! ¡Capturad a Charcadet para conseguir premios como Polvos Estelares, Ultra Balls, encuentros adicionales con Charcadet y más! Incluso os podríais encontrar una investigación de campo que culmina con encuentros con Charcadet con fondo especial… Eso sí, ¡con un poco de suerte!"
+            }
+          ]
+        },
+        {
+          "titulo": "Tienda en línea de Pokémon GO – Ultrapack de entradas del Día de la Comunidad de Charcadet",
+          "contenido": [
+            {
+              "type": "paragraph",
+              "text": "¡El Ultrapack de entradas del Día de la Comunidad de Charcadet se pondrá a la venta por 1,99 USD (o el precio equivalente en vuestra moneda local) e incluye una entrada para el evento y cinco Ultra Balls sin coste adicional!"
+            }
+          ]
+        },
+        {
+          "titulo": "¿Buscáis Entrenadores con los que jugar?",
+          "contenido": [
+            {
+              "type": "paragraph",
+              "text": "Si buscáis otros Entrenadores de vuestra zona con los que intercambiar, combatir o participar en incursiones el Día de la Comunidad, visitad el mapa o consultad eventos cercanos y encontraréis quedadas de la comunidad cercanas con días de antelación, para que podáis planificaros mejor. Estas quedadas de la comunidad las organizan los embajadores de la comunidad, que reciben apoyo oficial para celebrar eventos de Pokémon GO en sus comunidades. Si no hay embajadores de la comunidad cerca, podéis buscar quedadas cerca de donde os encontréis."
+            },
+            {
+              "type": "paragraph",
+              "text": "Obtened más información y encontrad vuestra comunidad"
+            },
+            {
+              "type": "paragraph",
+              "text": "¡Esperamos que estos recursos ayuden a los Entrenadores a ponerse en contacto entre ellos!"
+            },
+            {
+              "type": "paragraph",
+              "text": "Registraos en una quedada de embajador de la comunidad para conseguir una Investigación temporal que culmina en más encuentros con Charcadet con un fondo especial, ¡así como otros objetos prémium como recompensa!"
+            },
+            {
+              "type": "paragraph",
+              "text": "¡Consultad el calendario de eventos para conocer los próximos eventos y quedadas de la comunidad en Pokémon GO y haced planes!"
+            },
+            {
+              "type": "paragraph",
+              "text": "Más información al respecto aquí."
+            },
+            {
+              "type": "paragraph",
+              "text": "Prestad siempre atención a vuestro entorno al jugar a Pokémon GO. Los próximos eventos estarán sujetos a cambios. No os olvidéis de seguirnos en las redes sociales, activar la recepción de notificaciones push y suscribiros a nuestros correos electrónicos para estar al día."
+            },
+            {
+              "type": "paragraph",
+              "text": "—El equipo de Pokémon GO"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "metadata": {
       "url": "https://pokemongo.com/news/communitydayclassic-treecko-jan-2027",
       "relative_url": "/es/news/communitydayclassic-treecko-jan-2027",
       "fecha_publicacion": "2026-12-14T18:00:12.780Z",
@@ -35,7 +237,7 @@
           ]
         },
         {
-          "titulo": "Pokémon destacado",
+          "titulo": "Pokémon destacados",
           "contenido": [
             {
               "type": "paragraph",
@@ -221,7 +423,7 @@
           ]
         },
         {
-          "titulo": "Pokémon destacado",
+          "titulo": "Pokémon destacados",
           "contenido": [
             {
               "type": "paragraph",
